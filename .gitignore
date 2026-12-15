@@ -1,0 +1,23 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Java / Maven
+Backend/target/
+Backend/.mvn/wrapper/maven-wrapper.jar
+
+# Node
+Fronted/node_modules/
+Fronted/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

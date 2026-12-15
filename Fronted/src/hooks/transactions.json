@@ -1,0 +1,77 @@
+[
+    
+    {"id":"2fa4834e-dea4-4481-9f41-60ff2c3f0e6a","title":"Mehndi Payment","type":"Income","amount":800,"Category":"Freelancing","date":"2026-08-12","description":"Got my first mehndi payment."},
+
+    {"id":"5564d7a5-291b-4617-85d6-6499ad522296","title":"GSRTC","type":"Expense","amount":200,"Category":"Transport","date":"2026-07-02","description":"Banglore"},
+    
+    {"id":"2ed15b86-3768-42dd-92b0-90fa82b641a8","title":"Momo","type":"Expense","amount":200,"Category":"Food","date":"2026-08-05","description":"Momo Party with janu ."},
+
+    {"id":"f037357f-755f-4ded-81e4-5c851f8072d8","title":"Gift","type":"Income","amount":550,"Category":"Gift","date":"2026-08-06","description":"Got gift from Mom !"},
+
+    {"id":"77a19a88-ab1a-441e-8699-02ed82e0296c","title":"Netflix subscription","type":"Expense","amount":349,"Category":"Entertainment","date":"2026-08-05","description":"3 month netflix sub."},
+    
+    {"id":"86c9f6f1-138a-4cdd-a5f6-b086d8901db5","title":"Groceries","type":"Expense","amount":1450,"Category":"Food","date":"2026-08-04","description":"Weekly grocery shopping"},
+    
+    {"id":"e07aa50c-2499-4469-94b0-1c65d2b6f9db","title":"Restaurant","type":"Expense","amount":780,"Category":"Food","date":"2026-08-03","description":"Dinner with friends"},
+
+    {"id":"d690d922-4e19-4b0a-859b-5a1c0b20b6cb","title":"Salary","type":"Income","amount":80000,"Category":"Salary","date":"2026-08-02","description":"Got salary credited !! "},
+
+    {"id":"7a539248-79bf-43c1-bf39-e87389ec2b3e","title":"Cafe","type":"Expense","amount":240,"Category":"Food","date":"2026-08-01","description":"Coffee break"},
+
+    {"id":"245ef39b-ec08-4305-8f9c-1aa5ab2edb03","title":"Snacks","type":"Expense","amount":120,"Category":"Food","date":"2026-07-31","description":"Evening snacks"},
+
+    {"id":"71a3145d-06d5-4b0c-966e-5f0e5ff7169c","title":"Fuel","type":"Expense","amount":1800,"Category":"Transport","date":"2026-07-30","description":"Petrol refill"},
+
+    {"id":"d09ba6ff-12dc-4fb4-8d68-fbf359543c8d","title":"Metro","type":"Expense","amount":350,"Category":"Transport","date":"2026-07-29","description":"Metro travel"},
+
+    {"id":"aadcb85f-f9d9-4c22-9197-71b959e9a988","title":"Bus Pass","type":"Expense","amount":650,"Category":"Transport","date":"2026-07-28","description":"Monthly pass"},
+
+    {"id":"820c6bee-e589-437c-94f2-60397daa8450","title":"Amazon","type":"Expense","amount":2599,"Category":"Shopping","date":"2026-07-27","description":"Online shopping"},
+    
+    {"id":"1b4c05be-62ef-41e9-971a-7b1f9ec98053","title":"Website Project","type":"Income","amount":18000,"Category":"Freelancing","date":"2026-07-26","description":"Client payment"},
+
+    {"id":"9c59e9b1-f801-462f-a5a8-fbb38b83b220","title":"Shoes","type":"Expense","amount":3299,"Category":"Shopping","date":"2026-07-24","description":"Running shoes"},
+
+    {"id":"2696d659-106a-404d-af01-b87fc55af7ed","title":"Accessories","type":"Expense","amount":899,"Category":"Shopping","date":"2026-07-23","description":"Phone accessories"},
+
+    {"id":"6af631e0-f765-4349-a7df-404ed733078e","title":"Electricity","type":"Expense","amount":2350,"Category":"Bills","date":"2026-07-22","description":"Electricity bill"},
+
+    {"id":"d5d1f0dd-624d-4d4d-a9ee-dd6699ea5a6f","title":"Internet","type":"Expense","amount":899,"Category":"Bills","date":"2026-07-20","description":"Broadband recharge"},
+
+    {"id":"78f115eb-3f09-4382-a1f0-710b6f4f92ef","title":"Water Bill","type":"Expense","amount":420,"Category":"Bills","date":"2026-07-18","description":"Water bill"},
+
+    {"id":"44f88b86-cb40-434c-b385-7caa28eb1487","title":"Mobile Recharge","type":"Expense","amount":399,"Category":"Bills","date":"2026-07-17","description":"Recharge plan"},
+
+    {"id":"e50bb19a-781c-4029-80a7-f5982c8a6afd","title":"Movie","type":"Expense","amount":480,"Category":"Entertainment","date":"2026-07-16","description":"Weekend movie"},
+
+    {"id":"14493f74-7890-4d19-b730-3a750e65551f","title":"Spotify","type":"Expense","amount":119,"Category":"Entertainment","date":"2026-07-15","description":"Premium subscription"},
+
+    {"id":"97f6143f-4673-434d-b490-9374fd98d023","title":"Logo Design","type":"Income","amount":6500,"Category":"Freelancing","date":"2026-07-14","description":"Design project"},
+
+    {"id":"ffa1b685-ed66-427a-8d22-78b10271ed46","title":"Game","type":"Expense","amount":699,"Category":"Entertainment","date":"2026-07-13","description":"Game purchase"},
+
+    {"id":"016ade07-f31b-4355-b2b8-96f6d610be40","title":"Medicine","type":"Expense","amount":540,"Category":"Healthcare","date":"2026-07-12","description":"Medicines"},
+
+    {"id":"aa0b41bf-8327-4bf8-a653-56ba6eab520e","title":"Business Profit","type":"Income","amount":12000,"Category":"Business","date":"2026-07-11","description":"Monthly business income"},
+
+    {"id":"a4c7907d-0cee-429b-8e56-ba4fd0c9d70e","title":"Doctor Visit","type":"Expense","amount":900,"Category":"Healthcare","date":"2026-07-10","description":"Routine checkup"},
+    
+    {"id":"fb3cd7e8-236a-4181-a5d7-decd5d63793f","title":"Books","type":"Expense","amount":1150,"Category":"Education","date":"2026-07-08","description":"Programming books"},
+    
+    {"id":"12932e9c-64c0-4008-8c99-dacbcc12563f","title":"Course","type":"Expense","amount":2999,"Category":"Education","date":"2026-07-07","description":"React course"},
+
+    {"id":"10959719-79b2-4a20-854e-d2d8baf898c5","title":"Stock Profit","type":"Income","amount":4300,"Category":"Investment","date":"2026-07-06","description":"Booked profit"},
+
+    {"id":"b55ab244-4ddb-47bf-a61f-539ef4fd46ef","title":"Hotel","type":"Expense","amount":4200,"Category":"Travel","date":"2026-07-05","description":"Weekend stay"},
+
+    {"id":"7eb8a7e7-2347-4f6f-9552-d0032fd4fcfb","title":"Flight","type":"Expense","amount":7200,"Category":"Travel","date":"2026-07-04","description":"Flight booking"},
+
+    {"id":"9df6992e-844e-4d82-b664-347b34e7bd1f","title":"Misc Expense","type":"Expense","amount":350,"Category":"Other","date":"2026-07-02","description":"Unexpected purchase"},
+    
+    {"id":"594a8807-2c55-4a45-9dcb-42ba7d016228","title":"Pocket Money","type":"Income","amount":3000,"Category":"Allowance","date":"2026-06-30","description":"Monthly allowance"},
+    
+    {"id":"e034b18c-2bf5-410f-b967-80cb58d79b32","title":"Birthday Gift","type":"Income","amount":5000,"Category":"Gift","date":"2026-06-18","description":"Gift from family"},
+    
+    {"id":"dcccd2a7-8f29-4f3b-870f-ae329b043a8a","title":"refund","type":"Income","amount":449,"Category":"Refund","date":"2026-08-06","description":"blinkit refund"}
+
+]
